@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>متجر رقمي - قالب جاهز</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">متجر رقمي</a>
+      <nav class="nav">
+        <button id="cart-btn" class="cart-btn" aria-label="عربة الشراء">🛒 <span id="cart-count">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>بيع وشراء المنتجات الرقمية بسهولة</h1>
+        <p>قوالب، كتب إلكترونية، ملفات جاهزة — استلم الرابط تلقائياً بعد الدفع.</p>
+        <a id="shop-now" class="btn" href="#products">تصفح المنتجات</a>
+      </div>
+    </section>
+
+    <section id="products" class="container products-grid" aria-label="قائمة المنتجات">
+      <!-- Products injected by app.js -->
+    </section>
+
+    <section class="how container">
+      <h2>كيف يعمل المتجر</h2>
+      <ol>
+        <li>اختَر المنتج واضغط "أضف إلى السلة".</li>
+        <li>ادفع عبر الوسيلة التي تختارها (نموذج تجريبي هنا).</li>
+        <li>استلم رابط التحميل في صفحة التأكيد أو عبر البريد.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" id="close-cart">✕</button>
+      <h3>عربتك</h3>
+      <div id="cart-items"></div>
+      <div class="cart-footer">
+        <div id="cart-total">المجموع: 0 ريال</div>
+        <button id="checkout-btn" class="btn primary">الدفع (تجريبي)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout / Confirmation -->
+  <div id="checkout-modal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" id="close-checkout">✕</button>
+      <h3>نموذج الدفع (تجريبي)</h3>
+      <form id="checkout-form">
+        <label>البريد الإلكتروني (لإرسال روابط التحميل)</label>
+        <input type="email" id="email" required />
+        <label>اسم المستخدم (اختياري)</label>
+        <input type="text" id="username" />
+        <button type="submit" class="btn primary">إتمام الطلب</button>
+      </form>
+      <div id="download-links" style="display:none;">
+        <h4>روابط التحميل</h4>
+        <div id="links-list"></div>
+        <button id="done-btn" class="btn">إنهاء</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© جميع الحقوق محفوظة — متجر رقمي — قالب تجريبي</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

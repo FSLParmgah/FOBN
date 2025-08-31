@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pdf-001",
+    "title": "دليل التسويق للمبتدئين",
+    "price": 25,
+    "desc": "كتاب إلكتروني يشرح أساسيات التسويق الرقمي.",
+    "thumb": "📘",
+    "file": "downloads/marketing-guide.pdf"
+  },
+  {
+    "id": "ppt-002",
+    "title": "قوالب عروض جاهزة (10 قوالب)",
+    "price": 35,
+    "desc": "حزمة قوالب PowerPoint قابلة للتعديل.",
+    "thumb": "📊",
+    "file": "downloads/presentations.zip"
+  },
+  {
+    "id": "ps-003",
+    "title": "مجموعات أيقونات وتصاميم",
+    "price": 15,
+    "desc": "أيكونات وموك أب عالية الجودة للاستخدام التجاري.",
+    "thumb": "🎨",
+    "file": "downloads/design-pack.zip"
+  }
+]
